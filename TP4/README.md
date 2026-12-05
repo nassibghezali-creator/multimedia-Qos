@@ -1,9 +1,5 @@
-# TP4 – Téléphonie IP (VoIP) sous Cisco Packet Tracer
+# TP n°4 – Téléphonie IP (VoIP)
 
-Module : Multimédia & QoS
-Filière : 5ème année – ING-R
-Auteur : GHEZALI Nasib elmokhtar
-
-## Rapport
-
-[Voir le rapport du TP4 (Notion)](https://app.notion.com/p/T-l-phonie-IP-VoIP-sous-Cisco-Packet-Tracer-___________TP4-42dfc8aa356e804ab9eee206b9be8ea6?source=copy_link)
+Dans ce TP, on crée un réseau de téléphonie IP avec deux sites sous Cisco Packet Tracer.
+Chaque routeur sert de serveur de téléphonie (Cisco CME).
+Les sites sont reliés avec OSPF, et les appels passent d'un site à l'autre grâce aux dial-peers.
